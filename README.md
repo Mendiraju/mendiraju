@@ -23,4 +23,4 @@ Medicine graduate and AI trainer focused on **computational pharmacology**: appl
 - All India Rank 15, GPAT
 - All India Rank 22, NIPER JEE
 
-📫 rajumendir7@gmail.com
+📫 mnraju387@gmail.com
